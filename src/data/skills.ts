@@ -1,0 +1,78 @@
+import type { SkillCategory } from '../types/portfolio';
+
+export const SKILL_CATEGORIES: SkillCategory[] = [
+  {
+    id: 'languages',
+    title: 'Programming Languages',
+    subtitle: 'Core languages used across DSA, systems, and web projects',
+    iconName: 'code',
+    items: ['Java', 'C', 'C++', 'Python', 'R', 'SQL', 'JavaScript'],
+  },
+  {
+    id: 'web',
+    title: 'Web Development',
+    subtitle: 'Frontend interfaces, styling systems, and full-stack runtimes',
+    iconName: 'globe',
+    items: ['HTML5', 'CSS3', 'PHP', 'React', 'Node.js', 'Tailwind CSS', 'Vite'],
+  },
+  {
+    id: 'backend',
+    title: 'Backend & Databases',
+    subtitle: 'Async APIs, relational databases, document stores, and vector search',
+    iconName: 'database',
+    items: [
+      'FastAPI',
+      'Flask',
+      'PostgreSQL',
+      'PgVector',
+      'MySQL',
+      'Oracle SQL',
+      'MongoDB',
+      'Firebase Firestore',
+    ],
+  },
+  {
+    id: 'ai',
+    title: 'AI & Emerging Tech',
+    subtitle: 'Applied retrieval pipelines, LLM orchestration, and NLP workflows',
+    iconName: 'brain',
+    items: [
+      'Generative AI',
+      'Retrieval-Augmented Generation (RAG)',
+      'GraphRAG',
+      'NLP',
+      'LLM Integration',
+      'AI APIs',
+      'Hugging Face',
+      'Groq',
+    ],
+  },
+  {
+    id: 'fundamentals',
+    title: 'CS Fundamentals',
+    subtitle: 'Theoretical foundations guiding system design and problem solving',
+    iconName: 'cpu',
+    items: [
+      'Data Structures & Algorithms',
+      'Object-Oriented Programming',
+      'Operating Systems',
+      'Computer Networks',
+      'DBMS',
+      'SDLC',
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Tools & Platforms',
+    subtitle: 'Developer tooling, browser extensions, deployment, and automation',
+    iconName: 'wrench',
+    items: [
+      'Git',
+      'GitHub',
+      'VS Code',
+      'Vercel',
+      'Chrome Extensions (MV3)',
+      'RPA Tools',
+    ],
+  },
+];

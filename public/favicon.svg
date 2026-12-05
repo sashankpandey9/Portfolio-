@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#09090B"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="url(#borderGrad)" stroke-width="2"/>
+  <path d="M18 22.5C18 19.4624 20.4624 17 23.5 17H40.5C43.5376 17 46 19.4624 46 22.5V24.5H39.5V22.5H24.5V28.5H40.5C43.5376 28.5 46 30.9624 46 34V41.5C46 44.5376 43.5376 47 40.5 47H23.5C20.4624 47 18 44.5376 18 41.5V39.5H24.5V41.5H39.5V35H23.5C20.4624 35 18 32.5376 18 29.5V22.5Z" fill="url(#textGrad)"/>
+  <circle cx="49" cy="15" r="3" fill="#38BDF8"/>
+  <defs>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="18" y1="17" x2="46" y2="47" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F4F5"/>
+      <stop offset="1" stop-color="#A5B4FC"/>
+    </linearGradient>
+  </defs>
+</svg>
